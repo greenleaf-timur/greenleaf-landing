@@ -21,6 +21,26 @@
   box-sizing: border-box;
   font-variant-numeric: normal;
   font-feature-settings: "zero" 0;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+
+img {
+  -webkit-user-drag: none;
+}
+
+@media print {
+  body {
+    display: none !important;
+  }
 }
 
 html {
